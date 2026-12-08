@@ -280,8 +280,9 @@ a {
 
 .rental-jump {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
   margin-top: 1rem !important;
   font-family: var(--display);
   font-size: 0.95rem;
